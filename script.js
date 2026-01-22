@@ -23,3 +23,12 @@ document.getElementById("divBtn").addEventListener("click", function () {
     output.textContent = "Result: " + (Number(num1.value) / Number(num2.value));
   }
 });
+
+
+const clearBtn = document.getElementById("clearBtn");
+
+clearBtn.addEventListener("click", () => {
+  document.getElementById("num1").value = "";
+  document.getElementById("num2").value = "";
+  document.getElementById("calcOutput").textContent = "";
+});

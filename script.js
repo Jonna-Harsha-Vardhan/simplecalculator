@@ -22,6 +22,7 @@ document.getElementById("divBtn").addEventListener("click", function () {
   } else {
     output.textContent = "Result: " + (Number(num1.value) / Number(num2.value));
   }
+
 });
 
 
